@@ -1,0 +1,5 @@
+{
+    "version": "2.5.1",
+    "changelog": "1. 优化界面设计1，采用马卡龙配色方案\n2. 移除注册功能\n3. 支持7种主题颜色切换\n4. 修复下载更新功能\n5.下载不了直接用下面的地址去浏览器下载：https://env-00jxhjxyorn6.normal.cloudstatic.cn/xmbq.zip",
+    "download_url": "https://env-00jxhjxyorn6.normal.cloudstatic.cn/xmbq.zip"
+}
